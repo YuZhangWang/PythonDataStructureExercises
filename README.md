@@ -30,7 +30,7 @@
 | 原始目录 | `Python/20DataStructureExercises` |
 | 早期聚合仓库 | [`Python-Demo`](https://github.com/YuZhangWang/Python-Demo) |
 | 独立仓库 | [`PythonDataStructureExercises`](https://github.com/YuZhangWang/PythonDataStructureExercises) |
-| 配套博客 | [Data Structure Exercises](https://yuzhang.wang/project-python-data-structure-exercises/) |
+| 配套博客 | [Data Structure Exercises](https://yuzhang.wang/294-python-data-structure-exercises/) |
 
 ## 目录结构
 
@@ -132,7 +132,7 @@ Birthparadox()
 
 ## 相关文章
 
-- 博客文章：[Data Structure Exercises](https://yuzhang.wang/project-python-data-structure-exercises/)
+- 博客文章：[Data Structure Exercises](https://yuzhang.wang/294-python-data-structure-exercises/)
 - GitHub 仓库：[PythonDataStructureExercises](https://github.com/YuZhangWang/PythonDataStructureExercises)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
